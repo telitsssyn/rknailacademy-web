@@ -54,7 +54,7 @@ export function Footer({ lang, dict: t }: { lang: Locale; dict: Dictionary }) {
         <p className="text-xs text-muted/60 text-center">
           {t.footer.madeBy}{" "}
           <Link
-            href="https://www.instagram.com/telitsyn.dev/"
+            href="https://telitsyn.dev"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-brand transition-colors"

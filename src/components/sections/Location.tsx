@@ -10,7 +10,7 @@ export function Location({ dict: t }: { dict: Dictionary }) {
   const bookServiceHref = whatsappLink(t.whatsapp.bookService);
 
   return (
-    <Section id="location" muted>
+    <Section id="location">
       <div className="grid items-center gap-10 lg:grid-cols-2">
         <div>
           <h2 className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
