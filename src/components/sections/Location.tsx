@@ -22,8 +22,12 @@ export function Location({ dict: t }: { dict: Dictionary }) {
               <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-brand" />
               <span>
                 {t.site.addressLine1}
-                <br />
-                {t.site.addressLine2}
+                {t.site.addressLine2 && (
+                  <>
+                    <br />
+                    {t.site.addressLine2}
+                  </>
+                )}
               </span>
             </p>
             <a

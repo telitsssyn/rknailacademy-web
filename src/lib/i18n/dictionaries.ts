@@ -286,8 +286,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
     site: {
       brandTop: "Авторская академия",
       brandAccent: "Раймы Курашовны",
-      addressLine1: "Улица Лермонтова, дом 46, 2 этаж",
-      addressLine2: "Остановка «Гульдер», пересечение Лермонтова · Сатпаева",
+      addressLine1: "Улица Астана, 16/1",
+      addressLine2: "",
     },
   },
 
@@ -510,8 +510,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
     site: {
       brandTop: "Academy by",
       brandAccent: "Raima Kurashovna",
-      addressLine1: "46 Lermontov Street, 2nd floor",
-      addressLine2: "Gulder bus stop, intersection of Lermontov & Satpayev St.",
+      addressLine1: "16/1 Astana Street",
+      addressLine2: "",
     },
   },
 
@@ -734,8 +734,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
     site: {
       brandTop: "Авторлық академия",
       brandAccent: "Райма Құрашқызы",
-      addressLine1: "Лермонтов көшесі, 46-үй, 2-қабат",
-      addressLine2: "«Гүлдер» аялдамасы, Лермонтов · Сәтбаев қиылысы",
+      addressLine1: "Астана көшесі, 16/1",
+      addressLine2: "",
     },
   },
 };

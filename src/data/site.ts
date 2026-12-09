@@ -13,20 +13,20 @@ export const site = {
   phoneRaw: "77772842528",
 
   address: {
-    line1: "Улица Лермонтова, дом 46, 2 этаж",
-    line2: "Остановка «Гульдер», пересечение Лермонтова · Сатпаева",
+    line1: "Улица Астана, 16/1",
+    line2: "",
   },
 
   socials: {
     instagram: "https://www.instagram.com/rk_nail_academy/",
     whatsapp: "https://wa.me/77772842528",
     telegram: "https://t.me/raima2021",
-    twogis: "https://go.2gis.com/CMhZr",
+    twogis: "https://2gis.kz/pavlodar/firm/70000001104954185",
   },
 
   // Карта с меткой академии (Павлодар). Координаты lon,lat из карточки 2ГИС.
   mapEmbedSrc:
-    "https://yandex.ru/map-widget/v1/?ll=76.941837%2C52.290669&z=17&pt=76.941837,52.290669,pm2rdm",
+    "https://yandex.ru/map-widget/v1/?ll=76.93756%2C52.290859&z=17&pt=76.93756,52.290859,pm2rdm",
 
   copyrightYear: 2026,
 } as const;
